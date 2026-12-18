@@ -1,0 +1,5 @@
+[project]
+name = "moe-routing-lab"
+version = "0.1.0"
+description = "Simulation of MoE expert-routing predictability and window prefetch scheduling (arXiv:2612.13265)"
+requires-python = ">=3.9"
